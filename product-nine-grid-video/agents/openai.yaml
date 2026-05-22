@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product 9-Grid Video"
+  short_description: "Product promo grids and videos"
+  default_prompt: "输入产品图片和宣传内容，先审图并优化产品图，再生成多套九宫格宣传图，确认后制作 15 秒多参考图生视频。"
